@@ -2,7 +2,7 @@
 
 Versión de Pac-Man escrita en ensamblador del Motorola 68000 para el simulador [EASy68K](http://www.easy68k.com/). Proyecto de la asignatura de la UIB.
 
-**Autores:** Marc Navarro Amengual y Pau Monserrat Llabrés
+**Autores:** [Marc Navarro Amengual](https://github.com/t4kina) y [Pau Monserrat Llabrés](https://github.com/MONSELLA)
 
 <p align="center">
   <img src="img/gameplay.png" alt="Partida en curso" width="600">
