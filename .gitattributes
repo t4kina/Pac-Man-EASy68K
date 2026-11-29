@@ -1,0 +1,3 @@
+*.X68 text eol=crlf
+*.wav binary
+*.png binary
